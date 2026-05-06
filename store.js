@@ -44,7 +44,6 @@ class AbstractStore {
   notify() {
     this.subscribers.forEach(({ target, props }) => {
       this.notifyCall(target, this.getSelectedState(props))
-      target.render(this.getSelectedState(props))
     })
   }
 
